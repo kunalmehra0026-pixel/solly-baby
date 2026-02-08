@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maaf Kiya?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Kya apne mujhe maaf kiya? 🌹</h2>
+        <button id="yesBtn" onclick="celebrate()">Haan, Maaf Kiya!</button>
+        <button id="noBtn" onmouseover="moveButton()">Nahi!</button>
+        <div id="message"></div>
+    </div>
+
+    <script>
+        function moveButton() {
+            const btn = document.getElementById('noBtn');
+            const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+            btn.style.position = 'absolute';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+
+        function celebrate() {
+            document.getElementById('message').innerHTML = "<h3>YAYYY! I Love You Betu! ❤️ 🍨</h3>";
+            document.getElementById('noBtn').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
